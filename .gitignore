@@ -1,0 +1,52 @@
+# Rust标准.gitignore模板
+# 适用于Rust/Cargo项目
+
+# 编译输出目录
+/target/
+
+# 移除这些行的注释以忽略Cargo.lock文件
+# 注意：对于库项目，不应该提交Cargo.lock
+# 对于二进制项目（可执行程序），建议提交Cargo.lock以确保可重现的构建
+# Cargo.lock
+
+# Cargo构建输出
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 编辑器/IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.#*
+
+# 调试文件
+*.d
+*.pdb
+
+# 备份文件
+*.bak
+*.bk
+**/*.rs.bk
+
+# 日志文件
+*.log
+
+# 覆盖率输出
+/coverage/
+
+# 项目特定的忽略项
+.claude/

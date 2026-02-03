@@ -1,0 +1,16 @@
+[package]
+name = "worktime"
+version = "0.1.0"
+edition = "2021"
+description = "Calculate time remaining until end of workday"
+authors = ["Your Name"]
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+chrono = "0.4"
+
+[dev-dependencies]
+assert_cmd = "2.0"
+predicates = "2.0"
